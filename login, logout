@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $(".btn").click(function(){
+    $(".log").show(1000);
+    $(".out").hide(1000);
+  });
+   $(".btn1").click(function(){
+    $(".out").show(1000);
+    $(".log").hide(1000);
+  });
+  $(".btn2").click(function(){
+    $(".up").slideDown(1000);
+    $(".down").slideup(1000);
+    $(".out").hide(1000);
+    $(".log").hide(1000);
+
+  });
+  $(".btn3").click(function(){
+    $(".up").slideUp(1000);
+    $(".down").slideDown(1000);
+    $(".out").hide(1000);
+    $(".log").hide(1000);
+
+  });
+});
+</script>
+<style>
+  .log{
+    height: 300px;
+    width: 200px;
+    background-color: rgb(32, 245, 4);
+    position: absolute;
+    left: 300px;
+    top:40px;
+    border-radius: 50px;
+    display:none;
+  }
+   .out{
+    height: 300px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    left: 300px;
+    top:40px;
+    border-radius: 50px;
+    display: none;
+  }
+  .up{
+    height: 300px;
+    width: 200px;
+    background-color: rgb(255, 217, 0);
+    position: absolute;
+    left: 300px;
+    top:40px;
+    border-radius: 50px;
+    display: none;
+  }
+  .down{
+    height: 300px;
+    width: 200px;
+    background-color: rgb(60, 246, 246);
+    position: absolute;
+    left: 300px;
+    top:40px;
+    border-radius: 50px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<center>
+  <input type="button" class="btn" value="login">
+  <input type="button" class="btn1" value="logout">
+   <input type="button" class="btn2" value="logup">
+  <input type="button" class="btn3" value="logdown">
+<div class="log"></div>
+<div class="out"></div>
+<div class="up"></div>
+<div class="down"></div>
+</center>
+
+</body>
+</html>
+//////////////////////////////////////////////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $(".btn").click(function(){
+    $(".log").show(1000);
+    $(".out").hide(1000);
+  });
+   $(".btn1").click(function(){
+    $(".out").show(1000);
+    $(".log").hide(1000);
+  });
+});
+</script>
+<style>
+  .log{
+    height: 300px;
+    width: 200px;
+    background-color: rgb(32, 245, 4);
+    position: absolute;
+    left: 300px;
+    top:40px;
+    border-radius: 50px;
+    display:none;
+  }
+   .out{
+    height: 300px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    left: 300px;
+    top:40px;
+    border-radius: 50px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<center>
+  <input type="button" class="btn" value="login">
+  <input type="button" class="btn1" value="logout">
+<div class="log"></div>
+<div class="out"></div>
+</center>
+
+</body>
+</html>
+///////////////////////////////////////////////////////////////
